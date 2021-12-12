@@ -1,0 +1,18 @@
+Example submissions using code from this repository.
+
+**⚠ Spoiler alert ⚠**
+
+***
+
+#### Breadth-first search
+* [Submission](https://codeforces.com/contest/1272/submission/133212729) | _Nearest Opposite Parity_, Problem E, Codeforces Round #605 (Div. 3)
+
+#### Centroid decomposition
+* [Submission](https://codeforces.com/contest/914/submission/134372104) | _Palindromes in a Tree_, Problem E, Codecraft-18 and Codeforces Round #458 (Div. 1 + Div. 2, combined)
+* [Submission](https://codeforces.com/contest/715/submission/134267045) | _Digit Tree_, Problem C, Codeforces Round #372 (Div. 1)
+
+#### Knuth-Morris-Pratt algorithm
+* [Submission](https://codeforces.com/contest/471/submission/133975734) | _MUH and Cube Walls_, Problem D, Codeforces Round #269 (Div. 2)
+
+#### Mo's algorithm
+* [Submission](https://codeforces.com/contest/86/submission/136211091) | _Powerful Array_, Problem D, Yandex.Algorithm 2011: Round 2
