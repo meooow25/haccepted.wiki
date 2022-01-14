@@ -16,3 +16,6 @@ Example submissions using code from this repository.
 
 #### Mo's algorithm
 * [Submission](https://codeforces.com/contest/86/submission/136211091) | _Powerful Array_, Problem D, Yandex.Algorithm 2011: Round 2
+
+#### PQ-tree
+* [Submission](https://codeforces.com/contest/1552/submission/142711906) | _Organizing a Music Festival_, Problem I, Codeforces Global Round 15
