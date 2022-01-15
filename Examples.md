@@ -19,3 +19,6 @@ Example submissions using code from this repository.
 
 #### PQ-tree
 * [Submission](https://codeforces.com/contest/1552/submission/142711906) | _Organizing a Music Festival_, Problem I, Codeforces Global Round 15
+
+#### Segment tree
+* [Submission](https://codeforces.com/contest/484/submission/142745454) | _Sign on Fence_, Problem E, Codeforces Round #276 (Div. 1)
