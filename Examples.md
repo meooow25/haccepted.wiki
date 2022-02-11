@@ -11,6 +11,9 @@ Example submissions using code from this repository.
 * [Submission](https://codeforces.com/contest/914/submission/134372104) | _Palindromes in a Tree_, Problem E, Codecraft-18 and Codeforces Round #458 (Div. 1 + Div. 2, combined)
 * [Submission](https://codeforces.com/contest/715/submission/134267045) | _Digit Tree_, Problem C, Codeforces Round #372 (Div. 1)
 
+#### Disjoint set union
+* [Submission](https://codeforces.com/contest/566/submission/145996644) | _Restructuring Company_, Problem D, VK Cup 2015 - Finals, online mirror
+
 #### Knuth-Morris-Pratt algorithm
 * [Submission](https://codeforces.com/contest/471/submission/133975734) | _MUH and Cube Walls_, Problem D, Codeforces Round #269 (Div. 2)
 
