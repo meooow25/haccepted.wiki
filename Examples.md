@@ -11,6 +11,9 @@ Example submissions using code from this repository.
 * [Submission](https://codeforces.com/contest/914/submission/134372104) | _Palindromes in a Tree_, Problem E, Codecraft-18 and Codeforces Round #458 (Div. 1 + Div. 2, combined)
 * [Submission](https://codeforces.com/contest/715/submission/134267045) | _Digit Tree_, Problem C, Codeforces Round #372 (Div. 1)
 
+#### Convex hull
+* [Submission](https://codeforces.com/contest/166/submission/146178434) | _Polygons_, Problem B, Codeforces Round #113 (Div. 2)
+
 #### Disjoint set union
 * [Submission](https://codeforces.com/contest/566/submission/145996644) | _Restructuring Company_, Problem D, VK Cup 2015 - Finals, online mirror
 
