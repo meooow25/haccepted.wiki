@@ -20,6 +20,9 @@ Example submissions using code from this repository.
 #### Knuth-Morris-Pratt algorithm
 * [Submission](https://codeforces.com/contest/471/submission/133975734) | _MUH and Cube Walls_, Problem D, Codeforces Round #269 (Div. 2)
 
+#### Kruskal's algorithm
+* [Submission](https://codeforces.com/contest/1095/submission/148045007) | _Make It Connected_, Problem F, Codeforces Round #529 (Div. 3)
+
 #### Mo's algorithm
 * [Submission](https://codeforces.com/contest/86/submission/136211091) | _Powerful Array_, Problem D, Yandex.Algorithm 2011: Round 2
 
