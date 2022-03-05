@@ -5,7 +5,7 @@ Example submissions using code from this repository.
 ***
 
 #### Breadth-first search
-* [Submission](https://codeforces.com/contest/1272/submission/133212729) | _Nearest Opposite Parity_, Problem E, Codeforces Round #605 (Div. 3)
+* [Submission](https://codeforces.com/contest/1272/submission/148414765) | _Nearest Opposite Parity_, Problem E, Codeforces Round #605 (Div. 3)
 
 #### Centroid decomposition
 * [Submission](https://codeforces.com/contest/914/submission/134372104) | _Palindromes in a Tree_, Problem E, Codecraft-18 and Codeforces Round #458 (Div. 1 + Div. 2, combined)
