@@ -17,6 +17,9 @@ Example submissions using code from this repository.
 #### Disjoint set union
 * [Submission](https://codeforces.com/contest/566/submission/145996644) | _Restructuring Company_, Problem D, VK Cup 2015 - Finals, online mirror
 
+#### Floyd-Warshall algorithm
+* [Submission](https://atcoder.jp/contests/abc143/submissions/30193209) | _Travel by Car_, Problem E, AtCoder Beginner Contest 143
+
 #### Knuth-Morris-Pratt algorithm
 * [Submission](https://codeforces.com/contest/471/submission/133975734) | _MUH and Cube Walls_, Problem D, Codeforces Round #269 (Div. 2)
 
