@@ -14,6 +14,9 @@ Example submissions using code from this repository.
 #### Convex hull
 * [Submission](https://codeforces.com/contest/166/submission/146178434) | _Polygons_, Problem B, Codeforces Round #113 (Div. 2)
 
+#### Dinic's algorithm
+* [Submission](https://atcoder.jp/contests/abc193/submissions/30414314) | _Zebraness_, Problem F, AtCoder Beginner Contest 193
+
 #### Disjoint set union
 * [Submission](https://codeforces.com/contest/566/submission/145996644) | _Restructuring Company_, Problem D, VK Cup 2015 - Finals, online mirror
 
