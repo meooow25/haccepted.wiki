@@ -14,6 +14,9 @@ Example submissions using code from this repository.
 #### Convex hull
 * [Submission](https://codeforces.com/contest/166/submission/146178434) | _Polygons_, Problem B, Codeforces Round #113 (Div. 2)
 
+#### Dijkstra's algorithm
+* [Submission](https://atcoder.jp/contests/abc237/submissions/30920040) | _Skiing_, Problem E, AtCoder Beginner Contest 237
+
 #### Dinic's algorithm
 * [Submission](https://atcoder.jp/contests/abc193/submissions/30414314) | _Zebraness_, Problem F, AtCoder Beginner Contest 193
 
