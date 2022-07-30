@@ -42,4 +42,5 @@ Example submissions using code from this repository.
 * [Submission](https://codeforces.com/contest/484/submission/142745454) | _Sign on Fence_, Problem E, Codeforces Round #276 (Div. 1)
 
 #### Lazy segment tree
+* [Submission](https://codeforces.com/contest/52/submission/166275334) | _Circular RMQ_, Problem C, Codeforces Testing Round #1
 * [Submission](https://codeforces.com/contest/446/submission/166255450) | _DZY Loves Fibonacci Numbers_, Problem C, Codeforces Round #FF (Div. 1)
