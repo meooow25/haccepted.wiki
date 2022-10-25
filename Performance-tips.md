@@ -66,3 +66,44 @@ it can affect other places where you may _want_ this optimization.
 The possibly negative effect of `-ffull-laziness` is a known issue. See
 * [-ffull-laziness does more harm than good](https://gitlab.haskell.org/ghc/ghc/-/issues/8457)
 * [Sharing, Space Leaks, and Conduit and friends](https://www.well-typed.com/blog/2016/09/sharing-conduit)
+
+## Fold after traverse
+
+Consider that you want to strict fold over a list of values after traversing it using `traverse`, `for` or `sequenceA` (or their monadic versions). As a simple example, you want the sum of the elements in a mutable array of `Int`s.
+```hs
+sum <$> traverse (readArray a) [1..n]
+```
+This is... not good. It is much more performant to `foldM` directly.
+```hs
+foldM (\acc i -> (acc+) <$!> readArray a i) 0 [1..n]
+```
+Since this comes up once in a while, we can have a convenient definition:
+```hs
+foldlMapM' :: (Monad m, Traversable t) => (b -> a -> b) -> b -> (c -> m a) -> t c -> m b
+foldlMapM' f z g = foldM (\acc x -> f acc <$!> g x) z
+```
+And use it as:
+```hs
+foldlMapM' (+) 0 (readArray i) [1..n]
+```
+
+### Sidenote on mutable vectors
+
+[`Data.Array.MArray`](https://hackage.haskell.org/package/array-0.5.4.0/docs/Data-Array-MArray.html) offers the functions
+```hs
+getElems :: (MArray a e m, Ix i) => a i e -> m [e] 
+getAssocs :: (MArray a e m, Ix i) => a i e -> m [(i, e)] 
+```
+Be careful when using them, because they suffer from the same issue.
+
+If you're using mutable vectors from [`vector`](https://hackage.haskell.org/package/vector), you can fold over them directly using provided functions, so that's great.  
+
+### Benchmarks
+
+[Source](https://gist.github.com/meooow25/d05804bacd2fec9d99e5794d54a6b864)
+|                                                        |          |
+| ------------------------------------------------------ | -------- |
+| `sum <$> mapM (readArray a) [1..n]`                    | 398.8 ms |
+| `foldM (\acc i -> (acc+) <$!> readArray a i) 0 [1..n]` | 84.35 ms |
+| `foldlMapM' (+) 0 (readArray a) [1..n]`                | 82.80 ms |
+| `Vector.Unboxed.Mutable.foldl' (+) 0 a`                | 29.55 ms |
