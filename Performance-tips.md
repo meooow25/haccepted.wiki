@@ -79,12 +79,12 @@ foldM (\acc i -> (acc+) <$!> readArray a i) 0 [1..n]
 ```
 Since this comes up once in a while, we can have a convenient definition:
 ```hs
-foldlMapM' :: (Monad m, Traversable t) => (b -> a -> b) -> b -> (c -> m a) -> t c -> m b
-foldlMapM' f z g = foldM (\acc x -> f acc <$!> g x) z
+foldMComp :: Monad m => (b -> a -> b) -> (c -> m a) -> b -> c -> m b
+foldMComp f g = \z x -> f z <$!> g x
 ```
 And use it as:
 ```hs
-foldlMapM' (+) 0 (readArray i) [1..n]
+foldM ((+) `foldMComp` readArray a) 0 [1..n]
 ```
 
 ### Sidenote on mutable vectors
