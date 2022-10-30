@@ -103,7 +103,7 @@ If you're using mutable vectors from [`vector`](https://hackage.haskell.org/pack
 [Source](https://gist.github.com/meooow25/d05804bacd2fec9d99e5794d54a6b864)
 |                                                        |          |
 | ------------------------------------------------------ | -------- |
-| `sum <$> mapM (readArray a) [1..n]`                    | 398.8 ms |
-| `foldM (\acc i -> (acc+) <$!> readArray a i) 0 [1..n]` | 84.35 ms |
-| `foldlMapM' (+) 0 (readArray a) [1..n]`                | 82.80 ms |
-| `Vector.Unboxed.Mutable.foldl' (+) 0 a`                | 29.55 ms |
+| `sum <$> mapM (readArray a) [1..n]`                    | 395.0 ms |
+| `foldM (\acc i -> (acc+) <$!> readArray a i) 0 [1..n]` | 81.04 ms |
+| ``foldM ((+) `foldMComp` readArray a) 0 [1..n]``       | 81.71 ms |
+| `Vector.Unboxed.Mutable.foldl' (+) 0 a`                | 29.36 ms |
