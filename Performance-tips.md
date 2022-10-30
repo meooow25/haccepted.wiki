@@ -13,14 +13,15 @@ sort = toList . Seq.unstableSort . Seq.fromList
 
 If you need to be even faster and the [`vector-algorithms`](https://hackage.haskell.org/package/vector-algorithms) package
 is available, convert to a mutable unboxed/boxed vector and sort using an algorithm of choice.  
-If `vector-algorithms` is not available (which is usually the case), you can use the mergesort implementations in
+If `vector-algorithms` is not available (which is usually the case), you can use the mergesort implementations in haccepted's
 [Sort.hs](https://github.com/meooow25/haccepted/blob/master/src/Sort.hs).
 
 `Data.List.sort` is lazy, so a rare situation in which it can be the best choice is when you want to consume a small number of elements from
 the front of the sorted list.
 
-Below is a summary of some sorting methods benchmarked [here](https://gist.github.com/meooow25/b970d33913e05ec0925bdaef5f65d372), on a list
-of length $2\cdot{10}^5$.
+### Benchmarks
+A summary of some sorting methods benchmarked on a list of length $2\cdot{10}^5$:  
+[Source](https://gist.github.com/meooow25/b970d33913e05ec0925bdaef5f65d372)
 
 |                             | `[Int]`  | `[(Int, Int)]` |
 | --------------------------- | -------- | -------------- |
