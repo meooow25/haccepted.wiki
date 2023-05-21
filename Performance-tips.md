@@ -33,6 +33,49 @@ A summary of some sorting methods benchmarked on a list of length $2\cdot{10}^5$
 | haccepted unboxed mergesort | 35.72 ms | N/A            |
 | haccepted boxed mergesort   |          | 106.1 ms       |
 
+## Input and output
+
+### Input
+
+Do not use `getLine`, `read`, `readLn`. They are too slow and can cause TLE as soon as the input becomes moderately large.
+
+In competitive programming the input format is well-defined as ASCII text with space-separated values. Based on that, a simple option that works well is line-by-line input using strict `ByteString`s from [`bytestring`](https://hackage.haskell.org/package/bytestring).
+
+```hs
+import Data.List (unfoldr)
+import qualified Data.ByteString.Char8 as C
+
+-- Reads one line of space-separated Ints
+-- (<=' ') is a quick way to drop whitespace chars
+getInts :: IO [Int]
+getInts = unfoldr (C.readInt . C.dropWhile (<=' ')) <$> C.getLine
+```
+
+Sometimes, you want input to be faster, to be as fast as possible. The fastest way I have found is to read the full input into a `ByteString` and then consume it as needed. There is a convenient implementation of this in haccepted's [Scanner.hs](https://github.com/meooow25/haccepted/blob/master/src/Scanner.hs).
+
+### Output
+
+Output in competitive programming is usually much smaller compared to input.
+
+`show` and `putStrLn` are fast and work well enough.
+
+The fastest way to output that I know of is using `Data.ByteString.Builder`.
+
+### Benchmarks
+
+[Source](https://gist.github.com/meooow25/471d3dd87f819864beee2612be7bd084)
+
+| Input method                     |        |
+| -------------------------------- | ------ |
+| `getLine` and `read`             | 3.944s |
+| `ByteString` line-by-line        | 0.339s |
+| `ByteString` at once (`Scanner`) | 0.184s |
+
+| Output method             |        |
+| ------------------------- | ------ |
+| `putStrLn`                | 0.574s |
+| `ByteString` `Builder`    | 0.158s |
+
 ## Unwanted sharing
 
 This can be encountered when writing nested loops, such as for dynamic programming or Floyd-Warshall. Consider the following code,
